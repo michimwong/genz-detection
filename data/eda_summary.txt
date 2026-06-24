@@ -1,0 +1,43 @@
+==============================================================
+1. OVERALL CORPUS STATISTICS
+==============================================================
+  Total examples   : 15,378
+  Standard  (0)    :   6,349  ( 41.3%)
+  Gen-Z     (1)    :   9,029  ( 58.7%)
+  Class ratio (0:1): 0.70:1
+
+  By source dataset:
+label           standard  gen-z  total
+source_dataset                        
+brainrot            5373   6276  11649
+slang_defs             0   1750   1750
+slang_pairs          976   1003   1979
+
+==============================================================
+2. SPLIT SIZES
+==============================================================
+  Train : 10,764 total  |  standard   4,444  ( 41.3%)  |  gen-z   6,320  ( 58.7%)
+  Val   :  2,306 total  |  standard     952  ( 41.3%)  |  gen-z   1,354  ( 58.7%)
+  Test  :  2,308 total  |  standard     953  ( 41.3%)  |  gen-z   1,355  ( 58.7%)
+
+==============================================================
+3. TEXT LENGTH (token count) STATISTICS
+==============================================================
+  Standard (label 0)
+    mean=6.4  median=6  std=3.2  min=3  max=32
+  Gen-Z (label 1)
+    mean=13.1  median=15  std=5.3  min=3  max=32
+
+  Texts with ≤3 tokens: 572 (3.7%)  [these survive the is_valid() filter exactly at the boundary]
+
+==============================================================
+4. SPLIT OVERLAP CHECK (exact text match)
+==============================================================
+  Train ∩ Val  : 0 duplicates
+  Train ∩ Test : 0 duplicates
+  Val   ∩ Test : 0 duplicates
+  ✓ No cross-split leakage detected.
+
+  Saved → figures/eda_class_balance.png
+  Saved → figures/eda_length_distributions.png
+  Saved → figures/eda_length_by_source.png

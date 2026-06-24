@@ -1,0 +1,20 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.10881,
+    "val_f1": 0.997784,
+    "is_best": true
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.011397,
+    "val_f1": 0.997037,
+    "is_best": false
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.000994,
+    "val_f1": 0.99815,
+    "is_best": true
+  }
+]
