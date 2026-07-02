@@ -1,36 +1,21 @@
-# ---------------------------------------------------------------------------
-# Large datasets (raw Reddit dumps — multi-GB, regenerate via code/sample_reddit.py)
-# ---------------------------------------------------------------------------
-data/*.jsonl
-data/r_CasualConversation_comments.jsonl
-data/r_CasualConversation_posts.jsonl
-
-# ---------------------------------------------------------------------------
-# Trained model artifacts (regenerate via code/model_comparison.py)
-# ---------------------------------------------------------------------------
-models/
-*.pt
-*.pkl
-
-# ---------------------------------------------------------------------------
-# Python
-# ---------------------------------------------------------------------------
-venv/
-__pycache__/
-*.py[cod]
-*.egg-info/
-.ipynb_checkpoints/
-
-# ---------------------------------------------------------------------------
-# Secrets / environment
-# ---------------------------------------------------------------------------
+# Secrets / env
 .env
 *.key
 
-# ---------------------------------------------------------------------------
-# OS / editor cruft
-# ---------------------------------------------------------------------------
+# Virtual environment & Python cruft
+venv/
+.venv/
+__pycache__/
+*.pyc
 .DS_Store
-*.swp
-.vscode/
-.idea/
+.ipynb_checkpoints/
+
+# Huge raw Reddit dumps (obtain via Arctic Shift)
+data/r_CasualConversation_comments.jsonl
+data/r_CasualConversation_posts.jsonl
+*.jsonl
+
+# Oversized / regenerable model artefacts
+models/bert_best.pt
+models/bert_tokenizer/
+# models/*.pkl        # uncomment to also drop the sklearn pipelines
